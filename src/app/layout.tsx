@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const inter = Inter({
@@ -29,6 +30,7 @@ export default function RootLayout({
     <html lang="es" className={`${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}>
       <body className="min-h-full bg-[#F5F6F2] text-[#17201B] font-sans selection:bg-[#1B5E3C]/15 selection:text-[#12422A]">
         {children}
+        <Analytics />
       </body>
     </html>
   );
